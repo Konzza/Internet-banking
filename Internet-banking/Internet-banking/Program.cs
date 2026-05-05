@@ -11,7 +11,7 @@ namespace Internet_banking
     {
         static void Main(string[] args)
         {
-            Trnanslation("+79365378130", 1000);
+            Trnanslation("+79365378130", 5000);
         }
 
         static private void Trnanslation(string target, int count)
