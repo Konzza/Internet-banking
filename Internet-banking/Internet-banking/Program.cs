@@ -11,12 +11,12 @@ namespace Internet_banking
     {
         static void Main(string[] args)
         {
-            Trnanslation("+79365378130");
+            Trnanslation("+79365378130", 1000);
         }
 
-        static private void Trnanslation(string target)
+        static private void Trnanslation(string target, int count)
         {
-            Console.WriteLine($"Перевод клиенту {target} выполнен!");
+            Console.WriteLine($"Перевод клиенту {target} на сумму {count} выполнен!");
         }
     }
 }
